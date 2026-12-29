@@ -219,20 +219,7 @@ Original model. Surfaces from:
 
 ### Swirl, the video app
 
-Every clip is in the public domain:
-
-| Title | By | Source | Licence |
-|---|---|---|---|
-| Mushing Sled Dogs | National Park Service, Denali | https://archive.org/details/nps-video-dena-mushing-sled-dogs | Public domain (US government work) |
-| Bison in Snow (close up) | National Park Service, Yellowstone | https://archive.org/details/nps-video-yell-bison-in-snow-close-up | Public domain (US government work) |
-| Wolf Howl Caught on Remote Camera | National Park Service, Glacier Bay | https://archive.org/details/nps-video-glba-wolf-howl-caught-on-remote-camera | Public domain (US government work) |
-| Bison on Road | National Park Service, Yellowstone | https://archive.org/details/nps-video-yell-bison-on-road | Public domain (US government work) |
-| Snow Falling on Branch | National Park Service, Yellowstone | https://archive.org/details/nps-video-yell-snow-falling-on-branch | Public domain (US government work) |
-| Elk Bugle One | National Park Service, Yellowstone | https://archive.org/details/nps-video-yell-elk-bugle-one | Public domain (US government work) |
-| Wolf Gets a Closeup with a Remote Camera | National Park Service, Glacier Bay | https://archive.org/details/nps-video-glba-wolf-gets-a-closeup-with-a-remote-camera | Public domain (US government work) |
-| Light Snowfall in the Cabin District | National Park Service, Valles Caldera | https://archive.org/details/nps-video-vall-light-snowfall-in-the-cabin-district | Public domain (US government work) |
-| Wolf Research - Pup Attendance | National Park Service, Yukon-Charley Rivers | https://archive.org/details/nps-video-yuch-wolf-research--pup-attendance | Public domain (US government work) |
-| Snow Blowing | National Park Service, Yellowstone | https://archive.org/details/nps-video-yell-snow-blowing | Public domain (US government work) |
+The 25 clips in the video app were picked by the author of the game. They belong to the people who made them and none of the licences in this list covers them. If one of them is yours and you want it out, please open an issue.
 
 ## The main menu
 

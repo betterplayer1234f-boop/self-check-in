@@ -34,6 +34,7 @@ You both need the same version. If someone's game closes, the same code lets the
 - **Content:** being watched, followed and locked in, darkness, sudden scares. No blood. Not for children.
 - **Early version:** made and tested on Linux with an NVIDIA RTX 3060. It hasn't been tried on many other computers yet. If something breaks, please [open an issue](https://github.com/betterplayer1234f-boop/self-check-in/issues).
 - **Graphics card:** it has to support Vulkan, which most cards made since about 2015 do. If the game doesn't start, update your graphics driver first.
+- **The clips in the phone's video app** belong to the people who made them. If one is yours and you want it out, please open an issue.
 - **Internet games** run through Unity's Relay service with an anonymous sign-in. You don't need an account.
 
 ## Credits
