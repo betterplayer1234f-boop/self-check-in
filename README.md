@@ -11,11 +11,11 @@ A lo-fi horror game for two. It's the night before Christmas Eve, and you drive 
 
 ## Download
 
-**[Get the launcher on the release page](https://github.com/betterplayer1234f-boop/self-check-in/releases/latest)**. It downloads the game and keeps it up to date.
+**[Get the launcher](https://github.com/betterplayer1234f-boop/self-check-in/releases/download/launcher/SelfCheckIn-Launcher-linux.tar.gz)**. It downloads the game (about 500 MB) and keeps it up to date. Updates only load what changed.
 
-The game is for **Linux**. Download `SelfCheckIn-Launcher-linux.tar.gz`, unpack it and start `SelfCheckIn-Launcher`.
+The game is for **Linux**. Unpack `SelfCheckIn-Launcher-linux.tar.gz` and start `SelfCheckIn-Launcher`.
 
-If you don't want a launcher, the same release page has the game as a zip.
+If your launcher is from before 31 December 2026, please get it again once. The old one can't load the new updates.
 
 ## How to play together
 
